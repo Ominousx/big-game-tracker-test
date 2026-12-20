@@ -301,7 +301,7 @@
   "venue": "Olimpico",
   "home": "Roma",
   "away": "Juventus",
-  "result": null,
+  "result": "0 - 3",
   "confirmed_time": true,
   "time_is_utc": true
  },
@@ -313,7 +313,7 @@
   "venue": "Giuseppe Meazza",
   "home": "Milan",
   "away": "Como",
-  "result": null,
+  "result": "1 - 1",
   "confirmed_time": true,
   "time_is_utc": true
  },
@@ -337,7 +337,7 @@
   "venue": "Anfield",
   "home": "Liverpool",
   "away": "Spurs",
-  "result": null,
+  "result": "2 - 1",
   "confirmed_time": true,
   "time_is_utc": true
  },
